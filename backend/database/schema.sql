@@ -1,0 +1,3 @@
+CREATE DATABASE IF NOT EXISTS expense_tracker; USE expense_tracker;
+CREATE TABLE IF NOT EXISTS transactions(id INT AUTO_INCREMENT PRIMARY KEY,type ENUM('income','expense') NOT NULL,title VARCHAR(120) NOT NULL,category VARCHAR(80) NOT NULL,amount DECIMAL(12,2) NOT NULL,transaction_date DATE NOT NULL,notes TEXT NULL,created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP);
+INSERT INTO transactions(type,title,category,amount,transaction_date,notes) VALUES ('expense','Groceries','Food',1250,'2026-12-20','Weekly shopping'),('income','Salary','Salary',45000,'2026-12-01','Monthly salary');
